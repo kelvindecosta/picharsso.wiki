@@ -2,7 +2,7 @@
 
 Consider the following example:
 
-<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/image-to-text-art/master/assets/docs/braille/example.jpg" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/picharsso/master/assets/docs/braille/example.jpg" width="300"></p>
 
 With `braille` subcommand of the `art` subcommand, the program converts the image to text art using [Braille](https://www.unicode.org/charts/PDF/U2800.pdf) encoded characters.
 
@@ -18,13 +18,13 @@ With the `-t` argument, the program specifies the minimum pixel intensity for ea
 ```
 
 ```bash
-img2txt art braille assets/docs/braille/example.jpg -H
+picharsso art braille assets/docs/braille/example.jpg -H
 ```
 
-<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/image-to-text-art/master/assets/docs/braille/threshold128.png" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/picharsso/master/assets/docs/braille/threshold128.png" width="300"></p>
 
 ```bash
-img2txt art braille assets/docs/braille/example.jpg -H -t 64
+picharsso art braille assets/docs/braille/example.jpg -H -t 64
 ```
 
-<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/image-to-text-art/master/assets/docs/braille/threshold64.png" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/picharsso/master/assets/docs/braille/threshold64.png" width="300"></p>

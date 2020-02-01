@@ -2,7 +2,7 @@ The program can preserve the color in the image.
 
 Consider the following example:
 
-<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/image-to-text-art/master/assets/docs/color/example.jpg" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/picharsso/master/assets/docs/color/example.jpg" width="300"></p>
 
 ## Arguments
 
@@ -15,16 +15,16 @@ With the `-c` flag, the program preserves the colors in the image and applies th
 ```
 
 ```
-img2txt art ascii assets/docs/color/example.jpg -H -c
+picharsso art ascii assets/docs/color/example.jpg -H -c
 ```
 
-<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/image-to-text-art/master/assets/docs/color/ascii.png" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/picharsso/master/assets/docs/color/ascii.png" width="300"></p>
 
 ```
-img2txt art braille assets/docs/color/example.jpg -H -c
+picharsso art braille assets/docs/color/example.jpg -H -c
 ```
 
-<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/image-to-text-art/master/assets/docs/color/braille.png" width="300"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kelvindecosta/picharsso/master/assets/docs/color/braille.png" width="300"></p>
 
 The color is preserved regardless of the type of output chosen ([`output_type`](./Output))
 

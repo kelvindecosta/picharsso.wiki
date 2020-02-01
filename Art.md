@@ -3,11 +3,11 @@
 With the `art` subcommand, the program performs the image to text art conversion.
 
 ```bash
-img2txt art
+picharsso art
 ```
 
 ```
-usage: img2txt art [-h] {ascii,braille} ...
+usage: picharsso art [-h] {ascii,braille} ...
 
 positional arguments:
   {ascii,braille}

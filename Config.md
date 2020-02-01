@@ -3,7 +3,7 @@
 In its current state, with the `config` subcommand, the program simply outputs the _absolute path_ of the configuration file
 
 ```bash
-img2txt config
+picharsso config
 ```
 
 ```

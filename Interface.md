@@ -1,13 +1,13 @@
-The command `img2txt` is the entry point of the program.
+The command `picharsso` is the entry point of the program.
 
 ```bash
-img2txt
+picharsso
 ```
 
 ```
-usage: img2txt [-h] {config,art} ...
+usage: picharsso [-h] {config,art} ...
 
-Image to Text Art
+Picharsso
 
 positional arguments:
   {config,art}
